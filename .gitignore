@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Netlify
+.netlify/
+
+# Editor
+.DS_Store
+*.local
